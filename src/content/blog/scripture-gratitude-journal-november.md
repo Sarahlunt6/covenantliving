@@ -4,7 +4,7 @@ description: "Simple ways to make November a month of thanksgiving, with scriptu
 pubDate: 2026-11-06
 category: "Holidays"
 product: "gratitude-journal"
-draft: false
+draft: true
 faqs:
   - q: "What is a good scripture about gratitude?"
     a: "Doctrine and Covenants 59:7 says, \"Thou shalt thank the Lord thy God in all things.\" Psalm 100:4, 1 Thessalonians 5:18, and Alma 34:38 are also favorites for a month of thanksgiving."

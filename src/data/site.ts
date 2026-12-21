@@ -21,7 +21,7 @@ export const SITE = {
     title: 'Start 2027 in the scriptures',
     products: ['family-nt-journal-2027', 'daily-scripture-cards-2027', 'temple-tracker'],
   },
-  // Out-of-season products: hidden from the home page carousel, still listed in the Shop
+  // Out-of-season products: hidden everywhere on the site (home, Shop, AI summary) until removed from this list
   offSeason: ['gratitude-journal'],
   // Blog posts featured on the home page, first one large (file names in src/content/blog/).
   // Leave empty to show the newest posts.

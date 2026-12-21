@@ -29,7 +29,7 @@ export const GET: APIRoute = async ({ site }) => {
     '',
   ];
   for (const section of CATALOG_SECTIONS) {
-    const items = PRODUCTS.filter((p) => p.section === section);
+    const items = PRODUCTS.filter((p) => p.section === section && !SITE.offSeason.includes(p.slug));
     if (!items.length) continue;
     lines.push(`## Printables: ${section}`);
     for (const p of items) {

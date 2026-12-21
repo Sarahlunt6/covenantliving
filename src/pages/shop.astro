@@ -5,9 +5,10 @@ import { PRODUCTS } from '../data/products';
 import { CATALOG_SECTIONS, SITE } from '../data/site';
 
 const sectionSlug = (s: string) => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-');
-const sections = CATALOG_SECTIONS.filter((name) => PRODUCTS.some((p) => p.section === name));
+const inSeason = PRODUCTS.filter((p) => !SITE.offSeason.includes(p.slug));
+const sections = CATALOG_SECTIONS.filter((name) => inSeason.some((p) => p.section === name));
 // Products with photos first, so the top of the grid is the most visual
-const products = [...PRODUCTS].sort((a, b) => Number(!!b.image) - Number(!!a.image));
+const products = [...inSeason].sort((a, b) => Number(!!b.image) - Number(!!a.image));
 const abs = (p: string) => new URL(p, Astro.site).href;
 const jsonLd = [
   {

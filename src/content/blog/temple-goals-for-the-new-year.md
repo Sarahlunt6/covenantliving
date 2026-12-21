@@ -60,4 +60,4 @@ Next December, sit down with your notes. How many times did you go? Which visits
 >
 > — Psalm 27:4
 
-**Keep reading:** [Getting Ready for Come Follow Me 2027](/blog/come-follow-me-2027-new-testament-family/) · [A Scripture-Centered Gratitude Journal for November](/blog/scripture-gratitude-journal-november/)
+**Keep reading:** [Getting Ready for Come Follow Me 2027](/blog/come-follow-me-2027-new-testament-family/) · [Gospel-Centered Goals for Your Family in 2027](/blog/gospel-centered-family-goals-2027/)
