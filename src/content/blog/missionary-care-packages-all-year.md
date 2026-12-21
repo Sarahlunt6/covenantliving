@@ -4,6 +4,7 @@ description: "A simple plan for missionary care packages all year: which occasio
 pubDate: 2026-11-08
 category: "Missionary"
 product: "missionary-mom-journal"
+pinImage: "/images/pins/missionary-care-packages-all-year.jpg"
 draft: false
 faqs:
   - q: "How far ahead should I mail a missionary package?"

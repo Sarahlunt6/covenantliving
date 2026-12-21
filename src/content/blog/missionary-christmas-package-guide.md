@@ -4,6 +4,7 @@ description: "Ideas for a Christmas countdown package your missionary will love,
 pubDate: 2026-11-06
 category: "Missionary"
 product: "missionary-christmas-package"
+pinImage: "/images/pins/missionary-christmas-package-guide.jpg"
 draft: false
 faqs:
   - q: "When should I mail my missionary's Christmas package?"

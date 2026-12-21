@@ -4,6 +4,7 @@ description: "In 2027, Come, Follow Me studies the New Testament. Here's how to 
 pubDate: 2026-11-08
 category: "Come Follow Me"
 product: "family-nt-journal-2027"
+pinImage: "/images/pins/come-follow-me-2027-new-testament-family.jpg"
 draft: false
 faqs:
   - q: "What does Come, Follow Me study in 2027?"

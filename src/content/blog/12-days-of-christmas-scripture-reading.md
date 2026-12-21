@@ -4,6 +4,7 @@ description: "Twelve days of Christmas scripture readings, from Isaiah and the B
 pubDate: 2026-11-08
 category: "Holidays"
 product: "twelve-days-christmas-chart"
+pinImage: "/images/pins/12-days-of-christmas-scripture-reading.jpg"
 draft: false
 faqs:
   - q: "When do the 12 days of Christmas scripture readings start?"

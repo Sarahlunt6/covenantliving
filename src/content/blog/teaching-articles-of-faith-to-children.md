@@ -4,6 +4,7 @@ description: "Help children learn the Articles of Faith with one article at a ti
 pubDate: 2026-11-08
 category: "Primary"
 product: "articles-of-faith-cards"
+pinImage: "/images/pins/teaching-articles-of-faith-to-children.jpg"
 draft: false
 faqs:
   - q: "How many Articles of Faith are there?"

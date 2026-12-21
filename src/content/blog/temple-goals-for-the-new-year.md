@@ -4,6 +4,7 @@ description: "Ideas for setting a meaningful temple goal for the new year: how t
 pubDate: 2026-11-08
 category: "Gospel Living"
 product: "temple-tracker"
+pinImage: "/images/pins/temple-goals-for-the-new-year.jpg"
 draft: false
 faqs:
   - q: "How often should I go to the temple?"

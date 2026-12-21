@@ -4,6 +4,7 @@ description: "Keep Christ at the center of December with a simple daily reading 
 pubDate: 2026-11-06
 category: "Holidays"
 product: "luke-2-advent-cards"
+pinImage: "/images/pins/christ-centered-advent-luke-2.jpg"
 draft: false
 faqs:
   - q: "How many verses are in Luke 2?"

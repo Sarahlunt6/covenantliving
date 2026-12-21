@@ -4,6 +4,7 @@ description: "Simple, Christ-centered New Year goals for families, built around 
 pubDate: 2026-12-21
 category: "Gospel Living"
 product: "daily-scripture-cards-2027"
+pinImage: "/images/pins/gospel-centered-family-goals-2027.jpg"
 draft: false
 faqs:
   - q: "What are good gospel goals for a family?"

@@ -4,6 +4,7 @@ description: "Running out of things to say in your weekly email to your missiona
 pubDate: 2026-11-08
 category: "Missionary"
 product: "missionary-mom-journal"
+pinImage: "/images/pins/what-to-write-to-your-missionary.jpg"
 draft: false
 faqs:
   - q: "What should I write in my missionary's weekly email?"

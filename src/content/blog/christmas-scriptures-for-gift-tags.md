@@ -4,6 +4,7 @@ description: "Short, meaningful Christmas scriptures that fit on a gift tag, fro
 pubDate: 2026-11-08
 category: "Holidays"
 product: "scripture-gift-tags"
+pinImage: "/images/pins/christmas-scriptures-for-gift-tags.jpg"
 draft: false
 faqs:
   - q: "What is a short Christmas scripture for a gift tag?"

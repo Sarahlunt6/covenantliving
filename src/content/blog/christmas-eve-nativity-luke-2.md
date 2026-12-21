@@ -4,6 +4,7 @@ description: "Turn Luke 2 into a Christmas Eve tradition your family will rememb
 pubDate: 2026-11-08
 category: "Holidays"
 product: "christmas-eve-nativity-kit"
+pinImage: "/images/pins/christmas-eve-nativity-luke-2.jpg"
 draft: false
 faqs:
   - q: "How long does a family Nativity take?"

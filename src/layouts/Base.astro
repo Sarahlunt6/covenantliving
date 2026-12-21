@@ -96,6 +96,7 @@ const nav = [
     {publishedTime && <meta property="article:published_time" content={publishedTime.toISOString()} />}
     {modifiedTime && <meta property="article:modified_time" content={modifiedTime.toISOString()} />}
     <link rel="alternate" type="text/plain" title="Site summary for AI tools" href="/llms.txt" />
+    <link rel="alternate" type="application/rss+xml" title="Covenant Living blog" href="/rss.xml" />
     <script type="application/ld+json" set:html={JSON.stringify(structured)} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
