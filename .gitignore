@@ -4,3 +4,6 @@ dist/
 .env
 .env.*
 .DS_Store
+
+# Cloudflare Wrangler local files
+.wrangler/
