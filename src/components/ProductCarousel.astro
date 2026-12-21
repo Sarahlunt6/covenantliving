@@ -3,7 +3,7 @@ import { PRODUCTS } from '../data/products';
 import { SITE } from '../data/site';
 
 // Every product with a photo, featured ones first
-const slides = PRODUCTS.filter((p) => p.image).sort((a, b) => Number(!!b.featured) - Number(!!a.featured));
+const slides = PRODUCTS.filter((p) => p.image && !SITE.offSeason.includes(p.slug)).sort((a, b) => Number(!!b.featured) - Number(!!a.featured));
 ---
 
 <section class="carousel" aria-labelledby="carousel-title">

@@ -34,7 +34,6 @@ export const PRODUCTS: Product[] = [
     price: '$8.00',
     image: '/images/products/gratitude-journal.webp',
     etsyUrl: 'https://covenantliving.etsy.com/listing/4587275802',
-    featured: true,
   },
   {
     slug: 'luke-2-advent-cards',
@@ -54,7 +53,6 @@ export const PRODUCTS: Product[] = [
     price: '$7.00',
     image: '/images/products/missionary-christmas-package.webp',
     etsyUrl: 'https://covenantliving.etsy.com/listing/4601807691',
-    featured: true,
     previews: previews('missionary-christmas-package', 4),
   },
   {
@@ -120,6 +118,7 @@ export const PRODUCTS: Product[] = [
     price: '$10.00',
     image: '/images/products/daily-scripture-cards-2027.webp',
     etsyUrl: 'https://covenantliving.etsy.com/listing/4586071261',
+    featured: true,
   },
   {
     slug: 'primary-lesson-plans',
@@ -188,6 +187,7 @@ export const PRODUCTS: Product[] = [
     price: '$3.00',
     image: '/images/products/temple-tracker.webp',
     etsyUrl: 'https://covenantliving.etsy.com/listing/4587292706',
+    featured: true,
   },
 ];
 

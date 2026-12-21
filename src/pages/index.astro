@@ -9,8 +9,10 @@ import { getPosts } from '../data/posts';
 import { PRODUCTS, getProduct } from '../data/products';
 import { CATALOG_SECTIONS, SITE } from '../data/site';
 
-const latest = (await getPosts()).slice(0, 3);
-const featured = PRODUCTS.filter((p) => p.featured).slice(0, 3);
+const allPosts = await getPosts();
+const picked = SITE.homePosts.map((id) => allPosts.find((p) => p.id === id)).filter((p) => p !== undefined);
+const latest = (picked.length ? picked : allPosts).slice(0, 3);
+const featured = SITE.inSeason.products.map((slug) => getProduct(slug)).filter((p) => p !== undefined).slice(0, 3);
 const fan = SITE.heroProducts.map((slug) => getProduct(slug)).filter((p) => p?.image).slice(0, 3);
 const sectionSlug = (s: string) => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-');
 const ribbon = [...CATALOG_SECTIONS, ...CATALOG_SECTIONS];
@@ -77,8 +79,8 @@ const ribbon = [...CATALOG_SECTIONS, ...CATALOG_SECTIONS];
       <div class="wrap">
         <div class="section-head" data-reveal>
           <div>
-            <p class="eyebrow">In season now</p>
-            <h2>Made for this time of year</h2>
+            <p class="eyebrow">{SITE.inSeason.eyebrow}</p>
+            <h2>{SITE.inSeason.title}</h2>
           </div>
           <a class="arrow-link" href="/shop/">Shop all printables</a>
         </div>
