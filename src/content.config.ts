@@ -20,6 +20,17 @@ const blog = defineCollection({
     // Last time the post was meaningfully updated (shown to search engines)
     updatedDate: z.coerce.date().optional(),
     // Short questions and answers shown at the end of the post (and marked up for Google / AI search)
+    // Pinterest image text (scripts/make-pins.cjs). style: photo | bold | number
+    pin: z
+      .object({
+        style: z.enum(['photo', 'bold', 'number']).default('photo'),
+        kicker: z.string().optional(),
+        number: z.string().optional(),
+        title: z.string(),
+        sub: z.string().optional(),
+        cta: z.string().default('Read the post'),
+      })
+      .optional(),
     faqs: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
   }),
 });

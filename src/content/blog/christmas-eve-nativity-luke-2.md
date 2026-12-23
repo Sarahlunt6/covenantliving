@@ -5,6 +5,12 @@ pubDate: 2026-11-08
 category: "Holidays"
 product: "christmas-eve-nativity-kit"
 pinImage: "/images/pins/christmas-eve-nativity-luke-2.jpg"
+pin:
+  style: "photo"
+  kicker: "Christmas Eve"
+  title: "Act Out the Nativity as a Family"
+  sub: "Roles, costumes & a Luke 2 script"
+  cta: "Read the script ideas"
 draft: false
 faqs:
   - q: "How long does a family Nativity take?"

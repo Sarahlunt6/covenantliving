@@ -5,6 +5,12 @@ pubDate: 2026-11-08
 category: "Gospel Living"
 product: "temple-tracker"
 pinImage: "/images/pins/temple-goals-for-the-new-year.jpg"
+pin:
+  style: "bold"
+  kicker: "New Year 2027"
+  title: "Simple Temple Goals for the New Year"
+  sub: "Choose one that fits your life"
+  cta: "See the ideas"
 draft: false
 faqs:
   - q: "How often should I go to the temple?"

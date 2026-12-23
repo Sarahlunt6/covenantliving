@@ -5,6 +5,12 @@ pubDate: 2026-12-21
 category: "Primary"
 product: "primary-lesson-plans"
 pinImage: "/images/pins/teaching-primary-in-2027.jpg"
+pin:
+  style: "bold"
+  kicker: "Primary teachers"
+  title: "Start 2027 Ready to Teach Primary"
+  sub: "Schedule, lesson rhythm & tips by age"
+  cta: "Read the guide"
 draft: false
 faqs:
   - q: "What do Primary classes study in 2027?"

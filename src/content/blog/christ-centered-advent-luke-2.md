@@ -5,6 +5,12 @@ pubDate: 2026-11-06
 category: "Holidays"
 product: "luke-2-advent-cards"
 pinImage: "/images/pins/christ-centered-advent-luke-2.jpg"
+pin:
+  style: "photo"
+  kicker: "Advent"
+  title: "A Christ-Centered Advent Countdown"
+  sub: "24 days in Luke 2"
+  cta: "See the daily readings"
 draft: false
 faqs:
   - q: "How many verses are in Luke 2?"

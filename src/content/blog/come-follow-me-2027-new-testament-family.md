@@ -5,6 +5,12 @@ pubDate: 2026-11-08
 category: "Come Follow Me"
 product: "family-nt-journal-2027"
 pinImage: "/images/pins/come-follow-me-2027-new-testament-family.jpg"
+pin:
+  style: "bold"
+  kicker: "Come, Follow Me 2027"
+  title: "Get Ready for the New Testament Year"
+  sub: "A simple plan for families"
+  cta: "Read the plan"
 draft: false
 faqs:
   - q: "What does Come, Follow Me study in 2027?"

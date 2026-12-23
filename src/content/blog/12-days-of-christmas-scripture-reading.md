@@ -5,6 +5,13 @@ pubDate: 2026-11-08
 category: "Holidays"
 product: "twelve-days-christmas-chart"
 pinImage: "/images/pins/12-days-of-christmas-scripture-reading.jpg"
+pin:
+  style: "number"
+  number: "12"
+  kicker: "Christmas scripture plan"
+  title: "Days of Christmas in the Scriptures"
+  sub: "December 13 to Christmas Eve"
+  cta: "Get the reading plan"
 draft: false
 faqs:
   - q: "When do the 12 days of Christmas scripture readings start?"

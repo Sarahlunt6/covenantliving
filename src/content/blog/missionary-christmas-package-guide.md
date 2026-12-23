@@ -5,6 +5,12 @@ pubDate: 2026-11-06
 category: "Missionary"
 product: "missionary-christmas-package"
 pinImage: "/images/pins/missionary-christmas-package-guide.jpg"
+pin:
+  style: "photo"
+  kicker: "Missionary Christmas"
+  title: "Countdown Package Ideas for Your Missionary"
+  sub: "What to pack & when to mail"
+  cta: "Read the guide"
 draft: false
 faqs:
   - q: "When should I mail my missionary's Christmas package?"

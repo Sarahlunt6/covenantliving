@@ -5,6 +5,13 @@ pubDate: 2026-11-08
 category: "Holidays"
 product: "scripture-gift-tags"
 pinImage: "/images/pins/christmas-scriptures-for-gift-tags.jpg"
+pin:
+  style: "number"
+  number: "12"
+  kicker: "Gift tag ideas"
+  title: "Christmas Scriptures for Gift Tags"
+  sub: "Short verses that fit"
+  cta: "See all 12 verses"
 draft: false
 faqs:
   - q: "What is a short Christmas scripture for a gift tag?"

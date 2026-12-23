@@ -5,6 +5,13 @@ pubDate: 2026-11-08
 category: "Primary"
 product: "articles-of-faith-cards"
 pinImage: "/images/pins/teaching-articles-of-faith-to-children.jpg"
+pin:
+  style: "number"
+  number: "13"
+  kicker: "Primary"
+  title: "Articles of Faith Kids Can Memorize"
+  sub: "Games & tips that make it stick"
+  cta: "Read the tips"
 draft: false
 faqs:
   - q: "How many Articles of Faith are there?"

@@ -5,6 +5,12 @@ pubDate: 2026-11-08
 category: "Missionary"
 product: "missionary-mom-journal"
 pinImage: "/images/pins/what-to-write-to-your-missionary.jpg"
+pin:
+  style: "photo"
+  kicker: "Missionary moms"
+  title: "What to Write in Your Missionary's Weekly Email"
+  sub: "7 prompts for when you are stuck"
+  cta: "Get the prompts"
 draft: false
 faqs:
   - q: "What should I write in my missionary's weekly email?"

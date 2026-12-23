@@ -5,6 +5,13 @@ pubDate: 2026-12-21
 category: "Come Follow Me"
 product: "nt-reading-chart-2027"
 pinImage: "/images/pins/read-the-new-testament-in-2027.jpg"
+pin:
+  style: "number"
+  number: "260"
+  kicker: "New Testament 2027"
+  title: "Chapters. One a Weekday. Done by December."
+  sub: "Read the whole New Testament in 2027"
+  cta: "See the plan"
 draft: false
 faqs:
   - q: "How many chapters are in the New Testament?"

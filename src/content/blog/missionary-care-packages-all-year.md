@@ -5,6 +5,12 @@ pubDate: 2026-11-08
 category: "Missionary"
 product: "missionary-mom-journal"
 pinImage: "/images/pins/missionary-care-packages-all-year.jpg"
+pin:
+  style: "photo"
+  kicker: "Missionary moms"
+  title: "Plan a Year of Missionary Packages"
+  sub: "What to send, what to skip, when to mail"
+  cta: "Read the guide"
 draft: false
 faqs:
   - q: "How far ahead should I mail a missionary package?"
